@@ -1,0 +1,39 @@
+{
+  "name": "@genzcloud-dev/sdk-js",
+  "version": "0.1.0",
+  "description": "GENZCLOUD JavaScript SDK — official Developer Beta API client",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/genzcloud-dev/genzcloud-sdk-js.git"
+  },
+  "homepage": "https://docs.genzcloud.site/",
+  "bugs": {
+    "url": "https://github.com/genzcloud-dev/genzcloud-sdk-js/issues"
+  },
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "public"
+  }
+}
